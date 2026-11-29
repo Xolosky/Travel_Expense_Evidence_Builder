@@ -189,3 +189,15 @@ Verify the source folder contains files with supported extensions: `.jpg`, `.jpe
 
 **FX update shows "Missing FX Rate" for all rows**
 Open the generated Excel, go to the `FX_Rates` sheet, and fill in the `FX Rate To CLP` column for each date before clicking Update FX and KPIs.
+
+---
+
+## Configuration (optional)
+
+Default form values are read from environment variables, so no personal data lives in the code:
+
+| Variable | Meaning |
+|---|---|
+| `TRAVELER_NAME` | Pre-filled traveler name |
+| `TRAVEL_PROJECT` | Pre-filled project |
+| `TRAVEL_COUNTRY` | Pre-filled country |

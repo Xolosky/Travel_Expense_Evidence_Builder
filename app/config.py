@@ -9,13 +9,13 @@ APP_VERSION = "1.0.0"
 APP_GENERATED_BY = "Travel Expense Evidence Builder"
 
 # Default user values
-DEFAULT_TRAVELER = "Sebastian Arevalo"
-DEFAULT_PROJECT = "NorthAm"
-DEFAULT_COUNTRY = "USA"
+DEFAULT_TRAVELER = os.getenv("TRAVELER_NAME", "")
+DEFAULT_PROJECT = os.getenv("TRAVEL_PROJECT", "")
+DEFAULT_COUNTRY = os.getenv("TRAVEL_COUNTRY", "")
 DEFAULT_DESKTOP = Path(os.path.expanduser("~")) / "Desktop"
 
-# ENGIE-inspired color palette (configurable)
-ENGIE_COLORS = {
+# Color palette (configurable)
+THEME_COLORS = {
     "navy": "#001B3F",
     "blue": "#00A3E0",
     "cyan": "#00B5E2",
@@ -64,12 +64,12 @@ STATUS_PDF_CREATED = "PDF Created"
 STATUS_ERROR = "Error"
 
 STATUS_COLORS = {
-    STATUS_READY: ENGIE_COLORS["medium_gray"],
-    STATUS_SCANNING: ENGIE_COLORS["cyan"],
-    STATUS_EXCEL_CREATED: ENGIE_COLORS["blue"],
-    STATUS_WAITING_FX: ENGIE_COLORS["warning"],
-    STATUS_FX_UPDATED: ENGIE_COLORS["green"],
-    STATUS_WORD_CREATED: ENGIE_COLORS["green"],
-    STATUS_PDF_CREATED: ENGIE_COLORS["green"],
-    STATUS_ERROR: ENGIE_COLORS["error"],
+    STATUS_READY: THEME_COLORS["medium_gray"],
+    STATUS_SCANNING: THEME_COLORS["cyan"],
+    STATUS_EXCEL_CREATED: THEME_COLORS["blue"],
+    STATUS_WAITING_FX: THEME_COLORS["warning"],
+    STATUS_FX_UPDATED: THEME_COLORS["green"],
+    STATUS_WORD_CREATED: THEME_COLORS["green"],
+    STATUS_PDF_CREATED: THEME_COLORS["green"],
+    STATUS_ERROR: THEME_COLORS["error"],
 }

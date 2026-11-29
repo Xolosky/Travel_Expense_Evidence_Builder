@@ -10,7 +10,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
 from app.config import (
-    ENGIE_COLORS,
+    THEME_COLORS,
     SHEET_EXPENSE_INDEX,
     SHEET_FX_RATES,
     SHEET_SUMMARY,
@@ -21,15 +21,15 @@ logger = get_logger()
 
 
 def _warning_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["warning"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["warning"].lstrip("#"))
 
 
 def _success_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["success"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["success"].lstrip("#"))
 
 
 def _error_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["error"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["error"].lstrip("#"))
 
 
 def load_fx_rates(wb: openpyxl.Workbook) -> dict[date, float]:
