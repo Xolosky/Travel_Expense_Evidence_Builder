@@ -62,7 +62,7 @@ Click "Create PDF Copy". Uses Microsoft Word COM automation to export the `.docx
 ### Step 1 — Create Virtual Environment
 
 ```powershell
-cd C:\Users\s.arevalo.munoz\Laboratory\travel_expense_evidence_builder
+cd path\to\travel_expense_evidence_builder
 python -m venv .venv
 ```
 
@@ -85,7 +85,7 @@ pip install -r requirements.txt
 ### Option A — PowerShell (Recommended)
 
 ```powershell
-cd C:\Users\s.arevalo.munoz\Laboratory\travel_expense_evidence_builder
+cd path\to\travel_expense_evidence_builder
 .\.venv\Scripts\Activate.ps1
 python -m app.main --ui
 ```
