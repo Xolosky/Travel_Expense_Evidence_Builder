@@ -15,7 +15,7 @@ from openpyxl.worksheet.worksheet import Worksheet
 
 from app.config import (
     APP_GENERATED_BY,
-    ENGIE_COLORS,
+    THEME_COLORS,
     SHEET_DATA_QUALITY,
     SHEET_EVIDENCE_FILES,
     SHEET_EXPENSE_INDEX,
@@ -35,15 +35,15 @@ def _navy_font(bold: bool = True) -> Font:
 
 
 def _navy_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["navy"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["navy"].lstrip("#"))
 
 
 def _light_blue_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["light_blue"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["light_blue"].lstrip("#"))
 
 
 def _warning_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["warning"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["warning"].lstrip("#"))
 
 
 def _thin_border() -> Border:
@@ -150,7 +150,7 @@ def _build_fx_rates(ws: Worksheet, files: list[EvidenceFile]) -> None:
         "Do not modify the Date or Currency columns unless correcting a detected date."
     )
     instr_cell.fill = _light_blue_fill()
-    instr_cell.font = Font(name="Calibri", bold=True, color=ENGIE_COLORS["dark_gray"].lstrip("#"))
+    instr_cell.font = Font(name="Calibri", bold=True, color=THEME_COLORS["dark_gray"].lstrip("#"))
     instr_cell.alignment = Alignment(wrap_text=True, vertical="center")
     ws.row_dimensions[1].height = 36
 

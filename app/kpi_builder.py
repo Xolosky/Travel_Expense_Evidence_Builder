@@ -11,7 +11,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from app.config import (
-    ENGIE_COLORS,
+    THEME_COLORS,
     SHEET_EXPENSE_INDEX,
     SHEET_KPI_DASHBOARD,
     SHEET_DATA_QUALITY,
@@ -23,11 +23,11 @@ logger = get_logger()
 
 
 def _navy_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["navy"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["navy"].lstrip("#"))
 
 
 def _light_gray_fill() -> PatternFill:
-    return PatternFill("solid", fgColor=ENGIE_COLORS["light_gray"].lstrip("#"))
+    return PatternFill("solid", fgColor=THEME_COLORS["light_gray"].lstrip("#"))
 
 
 def _navy_font(size: int = 11, bold: bool = True) -> Font:

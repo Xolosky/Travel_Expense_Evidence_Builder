@@ -21,7 +21,7 @@ from app.config import (
     DEFAULT_DESKTOP,
     DEFAULT_PROJECT,
     DEFAULT_TRAVELER,
-    ENGIE_COLORS,
+    THEME_COLORS,
     OUTPUT_SUBFOLDER,
     STATUS_COLORS,
     STATUS_EXCEL_CREATED,
@@ -39,7 +39,7 @@ from app.logger_setup import get_logger, setup_logger
 
 logger = get_logger()
 
-C = ENGIE_COLORS
+C = THEME_COLORS
 
 
 class TravelExpenseApp:

@@ -62,7 +62,7 @@ Click "Create PDF Copy". Uses Microsoft Word COM automation to export the `.docx
 ### Step 1 — Create Virtual Environment
 
 ```powershell
-cd C:\Users\s.arevalo.munoz\Laboratory\travel_expense_evidence_builder
+cd path\to\travel_expense_evidence_builder
 python -m venv .venv
 ```
 
@@ -85,7 +85,7 @@ pip install -r requirements.txt
 ### Option A — PowerShell (Recommended)
 
 ```powershell
-cd C:\Users\s.arevalo.munoz\Laboratory\travel_expense_evidence_builder
+cd path\to\travel_expense_evidence_builder
 .\.venv\Scripts\Activate.ps1
 python -m app.main --ui
 ```
@@ -189,3 +189,15 @@ Verify the source folder contains files with supported extensions: `.jpg`, `.jpe
 
 **FX update shows "Missing FX Rate" for all rows**
 Open the generated Excel, go to the `FX_Rates` sheet, and fill in the `FX Rate To CLP` column for each date before clicking Update FX and KPIs.
+
+---
+
+## Configuration (optional)
+
+Default form values are read from environment variables, so no personal data lives in the code:
+
+| Variable | Meaning |
+|---|---|
+| `TRAVELER_NAME` | Pre-filled traveler name |
+| `TRAVEL_PROJECT` | Pre-filled project |
+| `TRAVEL_COUNTRY` | Pre-filled country |

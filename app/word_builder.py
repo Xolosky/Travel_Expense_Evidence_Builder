@@ -15,7 +15,7 @@ from docx.shared import Cm, Inches, Pt, RGBColor
 
 from app.config import (
     APP_GENERATED_BY,
-    ENGIE_COLORS,
+    THEME_COLORS,
     SHEET_EXPENSE_INDEX,
     SHEET_SUMMARY,
 )
@@ -112,7 +112,7 @@ def _add_expense_summary_table(doc: Document, rows: list[dict]) -> None:
     for i, h in enumerate(col_headers):
         cell = table.rows[0].cells[i]
         cell.width = Cm(col_widths_cm[i])
-        _set_cell_bg(cell, ENGIE_COLORS["navy"])
+        _set_cell_bg(cell, THEME_COLORS["navy"])
         _cell_text(cell, h, bold=True, colour=_WHITE, size_pt=8)
         cell.paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.CENTER
 
